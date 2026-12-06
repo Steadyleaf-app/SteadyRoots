@@ -1,0 +1,23 @@
+{
+  "name": "SteadyRoots \u2014 Invest Smart. Grow Wise.",
+  "short_name": "SteadyRoots",
+  "description": "Household financial record keeping and educational planning.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ee",
+  "theme_color": "#075b3d",
+  "icons": [
+    {
+      "src": "assets/steadyroots-app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/steadyroots-launcher-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
